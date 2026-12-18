@@ -5,15 +5,15 @@
 <!-- markdownlint-disable MD041 -- First line in a file should be a top-level heading -->
 # tukz-live-kernel-patch
 
-Keeps a Debian-based machine on the newest stable kernel that ZFS and its other DKMS modules can build against. Until the next reboot, it live-patches the running kernel for security fixes. New kernels are installed and their signed UKIs are built, but the machine isn't rebooted unless it's set to.
+tukz-live-kernel-patch keeps a Debian machine on the newest stable kernel that the machine's ZFS and other DKMS modules can build against. Until the next reboot, it live-patches the running kernel for security fixes. New kernels are installed and their signed UKIs are built, but the machine isn't rebooted unless it's set to.
 
 It's part of [tukzedo](https://github.com/tukzedo/tukzedo-linux), but it's meant to work as a standalone tool too. It's written in Rust.
 
 ## Status
 
-Design only, with no code yet. The plan is in [project/design.md](project/design.md).
+There's a design so far, but no code yet. The plan is in [project/design.md](project/design.md).
 
-If your distro already has live patches for its own kernel, such as Ubuntu with Canonical Livepatch or RHEL with kpatch, this isn't the tool you need.
+If your distro already has live patches for its own kernel, this isn't the tool you need. Ubuntu has Canonical Livepatch, for example, and RHEL has kpatch.
 
 ## Support
 
