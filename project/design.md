@@ -46,6 +46,10 @@ It's a standalone product in the tukzedo family, and Tukzedo Linux is the first 
 
 - Starting fresh was chosen over forking hvpatch or adding Debian support to it, because most of the work is specific to Debian, UKIs, and the MOK. Ideas and code from hvpatch are used where they help, with attribution. hvpatch is GPL-2.0-only.
 
+- Rust was chosen over Bash. The checks done before a patch is loaded are where a bug costs the most, and tukzedo's own apps lead with Rust. hvpatch's agent is written in Rust too, so its code can be borrowed without a rewrite.
+
+- The license is GPL-2.0-or-later. A file taken from hvpatch stays GPL-2.0-only, and its header says so.
+
 ## Prior art
 
 No open-source project found on 2026-12-18 does both jobs. These are the ones with something to borrow:
@@ -61,10 +65,6 @@ No open-source project found on 2026-12-18 does both jobs. These are the ones wi
 | Proxmox `kernel pin`          | A trial boot of a new kernel for one boot only, with `--next-boot`.
 
 ## Needs more thought
-
-- The language. tukzedo's own apps lead with Rust.
-
-- The license. Code copied from hvpatch needs a license compatible with GPL-2.0-only, and livepatch modules have to be GPL.
 
 - Which kernel line to follow on Debian 13. Live patching needs the 7.x backports kernel, and the Debian security team doesn't cover backports.
 
